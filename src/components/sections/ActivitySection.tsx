@@ -4,7 +4,7 @@ import { activities } from '../../store/mockData';
 import Collapse from '../Collapse';
 import { Calendar, ChevronDown, ChevronUp } from 'lucide-react';
 
-const PREVIEW_COUNT = 10;
+const PREVIEW_COUNT = 5;
 
 const ActivitySection: React.FC = () => {
   const { t, i18n } = useTranslation();

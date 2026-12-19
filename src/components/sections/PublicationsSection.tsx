@@ -6,7 +6,7 @@ import { FileText, ExternalLink, Code, Play, ChevronDown, ChevronUp } from 'luci
 
 const linkClass = 'inline-flex items-center px-3 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-200 bg-gray-100 dark:bg-gray-700 rounded-md hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors';
 
-const PREVIEW_COUNT = 10;
+const PREVIEW_COUNT = 5;
 
 const PublicationsSection: React.FC = () => {
   const { t, i18n } = useTranslation();
