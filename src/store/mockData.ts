@@ -108,10 +108,10 @@ export const profileData = {
         zh: "福州大学"
       },
       degree: {
-        en: "B.S.",
-        zh: "学士"
+        en: "B.S. in Computer Science",
+        zh: "计算机科学学士"
       },
-      year: "2018"
+      year: "2014 - 2018"
     }
   ],
   social: {
