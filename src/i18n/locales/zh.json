@@ -4,10 +4,12 @@
     "publications": "论文发表",
     "awards": "获奖情况",
     "opensource": "开源项目",
-    "services": "学术服务"
+    "services": "学术服务",
+    "menu_open": "打开菜单",
+    "menu_close": "关闭菜单"
   },
   "profile": {
-    "role": "高级研究员",
+    "role": "安全鉴伪算法负责人",
     "about": "关于我",
     "interests": "研究兴趣",
     "education": "教育背景与工作经历",
@@ -26,5 +28,10 @@
   },
   "footer": {
     "copyright": "© 2026 Shen Chen. 保留所有权利。"
+  },
+  "notFound": {
+    "title": "页面不存在",
+    "description": "你访问的页面不存在，或已经被移动。",
+    "home": "返回首页"
   }
 }

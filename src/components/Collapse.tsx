@@ -6,11 +6,12 @@ import { useTranslation } from 'react-i18next';
 interface CollapseProps {
   title: React.ReactNode;
   children: React.ReactNode;
+  trailing?: React.ReactNode;
   defaultOpen?: boolean;
   className?: string;
 }
 
-const Collapse: React.FC<CollapseProps> = ({ title, children, defaultOpen = false, className = '' }) => {
+const Collapse: React.FC<CollapseProps> = ({ title, children, trailing, defaultOpen = false, className = '' }) => {
   const [isOpen, setIsOpen] = useState(defaultOpen);
   const { t } = useTranslation();
 
@@ -18,11 +19,12 @@ const Collapse: React.FC<CollapseProps> = ({ title, children, defaultOpen = fals
     <div className={`border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden bg-white dark:bg-gray-800 shadow-sm transition-colors duration-300 ${className}`}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-full px-6 py-4 flex items-center justify-between bg-gray-50 dark:bg-gray-800/50 hover:bg-gray-100 dark:hover:bg-gray-700/50 transition-colors duration-200 text-left"
+        className="w-full px-6 py-4 flex items-start gap-4 bg-gray-50 dark:bg-gray-800/50 hover:bg-gray-100 dark:hover:bg-gray-700/50 transition-colors duration-200 text-left"
       >
-        <div className="font-medium text-gray-900 dark:text-gray-100 text-lg">{title}</div>
-        <div className="flex items-center text-gray-500 dark:text-gray-400">
-          <span className="text-sm mr-2 hidden sm:block">
+        <div className="min-w-0 flex-1 font-medium text-gray-900 dark:text-gray-100 text-lg">{title}</div>
+        <div className="flex shrink-0 items-center gap-3 pt-1 whitespace-nowrap text-sm text-gray-500 dark:text-gray-400">
+          {trailing}
+          <span className="hidden sm:inline">
             {isOpen ? t('sections.collapse') : t('sections.view_more')}
           </span>
           {isOpen ? <ChevronUp size={20} /> : <ChevronDown size={20} />}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found · Shen Chen</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="180x180" href="/favicon.png" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          var dark = theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+          var lang = localStorage.getItem('i18nextLng') || '';
+          if (lang.toLowerCase().indexOf('zh') === 0) {
+            document.documentElement.lang = 'zh-CN';
+            document.title = '页面不存在 · 陈燊';
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      :root { color-scheme: light; }
+      html.dark { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: #f9fafb;
+        color: #111827;
+      }
+      html.dark body { background: #111827; color: #f3f4f6; }
+      main {
+        width: min(100%, 32rem);
+        text-align: center;
+        background: #fff;
+        border: 1px solid #f3f4f6;
+        border-radius: 1rem;
+        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+        padding: 3rem 1.5rem;
+      }
+      html.dark main { background: #1f2937; border-color: #374151; }
+      .code {
+        margin: 0;
+        font-size: 0.875rem;
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        color: #2563eb;
+      }
+      html.dark .code { color: #60a5fa; }
+      h1 {
+        margin: 1rem 0 0;
+        font-size: 1.875rem;
+        line-height: 1.2;
+        background: linear-gradient(90deg, #2563eb, #4f46e5);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      html.dark h1 { background: linear-gradient(90deg, #60a5fa, #818cf8); -webkit-background-clip: text; background-clip: text; }
+      p { margin: 0.75rem 0 0; color: #4b5563; line-height: 1.6; }
+      html.dark p { color: #d1d5db; }
+      a {
+        display: inline-flex;
+        margin-top: 2rem;
+        padding: 0.7rem 1.25rem;
+        border-radius: 999px;
+        text-decoration: none;
+        color: #fff;
+        font-size: 0.875rem;
+        font-weight: 600;
+        background: linear-gradient(90deg, #2563eb, #4f46e5);
+      }
+      a:hover { opacity: 0.9; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="code">404</p>
+      <h1>Page not found</h1>
+      <p>This page does not exist, or it has been moved.</p>
+      <h1 lang="zh-CN">页面不存在</h1>
+      <p lang="zh-CN">你访问的页面不存在，或已经被移动。</p>
+      <a href="/">Back to homepage / 返回首页</a>
+    </main>
+  </body>
+</html>

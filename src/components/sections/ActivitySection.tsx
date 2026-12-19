@@ -1,12 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { activities } from '../../store/mockData';
 import Collapse from '../Collapse';
-import { Calendar } from 'lucide-react';
+import { Calendar, ChevronDown, ChevronUp } from 'lucide-react';
+
+const PREVIEW_COUNT = 5;
 
 const ActivitySection: React.FC = () => {
   const { t, i18n } = useTranslation();
-  const lang = i18n.language as 'en' | 'zh';
+  const lang = i18n.language?.startsWith('zh') ? 'zh' : 'en';
+  const [expanded, setExpanded] = useState(false);
+  const visible = expanded ? activities : activities.slice(0, PREVIEW_COUNT);
 
   return (
     <section id="home" className="space-y-6">
@@ -16,19 +20,19 @@ const ActivitySection: React.FC = () => {
       </h2>
       
       <div className="space-y-4">
-        {activities.map((activity) => (
+        {visible.map((activity) => (
           <Collapse 
             key={activity.id}
             title={
-              <div className="flex flex-col sm:flex-row sm:items-center gap-2">
-                <span className="text-gray-900 dark:text-white font-semibold">
-                  {activity.title[lang] || activity.title.en}
-                </span>
-                <span className="flex items-center text-sm text-gray-500 dark:text-gray-400 sm:ml-auto">
-                  <Calendar size={14} className="mr-1" />
-                  {activity.date}
-                </span>
-              </div>
+              <span className="text-gray-900 dark:text-white font-semibold">
+                {activity.title[lang] || activity.title.en}
+              </span>
+            }
+            trailing={
+              <span className="inline-flex items-center font-normal text-gray-500 dark:text-gray-400">
+                <Calendar size={14} className="mr-1 shrink-0" />
+                {activity.date}
+              </span>
             }
           >
             {activity.papers ? (
@@ -47,6 +51,16 @@ const ActivitySection: React.FC = () => {
           </Collapse>
         ))}
       </div>
+      {activities.length > PREVIEW_COUNT && (
+        <button
+          type="button"
+          onClick={() => setExpanded((open) => !open)}
+          className="w-full py-2.5 inline-flex items-center justify-center gap-1 text-sm font-medium text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors"
+        >
+          {expanded ? t('sections.collapse') : t('sections.view_more')}
+          {expanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+        </button>
+      )}
     </section>
   );
 };
