@@ -54,7 +54,7 @@ export const profileData = {
         { text: "TFace", url: "https://github.com/Tencent/TFace" },
         { text: " (1.5K stars)." }
       ],
-      [{ text: "I have published 20+ papers at top venues including CVPR, ICCV, ECCV, AAAI, ICML, and IJCV, with a Google Scholar citation count approaching 3,000. In the image forensics community, I have earned 2 first-place finishes and 4 runner-up awards in international competitions, including the Deepfake Detection and Deepfake Attribution challenges." }]
+      [{ text: "I have published 20+ papers at top venues including CVPR, ICCV, ECCV, AAAI, ICML, and IJCV, with 3,600 citations on Google Scholar. In the image forensics community, I have earned 2 first-place finishes and 4 runner-up awards in international competitions, including the Deepfake Detection and Deepfake Attribution challenges." }]
     ],
     zh: [
       [{ text: "腾讯优图实验室安全鉴伪算法负责人，主要研究方向为图像取证、深度伪造检测、AIGC 检测、多模态大模型及智能体。" }],
@@ -67,7 +67,7 @@ export const profileData = {
         { text: "TFace", url: "https://github.com/Tencent/TFace" },
         { text: "项目（1.5K stars）。" }
       ],
-      [{ text: "在 CVPR、ICCV、ECCV、AAAI、ICML、IJCV 等顶级会议和期刊发表论文 20 余篇，Google Scholar 引用量近 3000 次。在图像取证领域累计获得 2 次国际竞赛冠军、4 次竞赛亚军，包括 Deepfake 检测、Deepfake 溯源等赛事冠军。" }]
+      [{ text: "在 CVPR、ICCV、ECCV、AAAI、ICML、IJCV 等顶级会议和期刊发表论文 20 余篇，Google Scholar 引用量为 3600 次。在图像取证领域累计获得 2 次国际竞赛冠军、4 次竞赛亚军，包括 Deepfake 检测、Deepfake 溯源等赛事冠军。" }]
     ]
   },
   interests: {
