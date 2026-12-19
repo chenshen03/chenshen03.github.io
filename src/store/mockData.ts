@@ -133,7 +133,7 @@ export const activities = [
   },
   {
     id: 14,
-    date: "2026",
+    date: "2026.07",
     title: {
       en: "1 paper accepted by ACM MM 2026 (Oral & Outstanding Paper Award 🏆)",
       zh: "1 篇论文被 ACM MM 2026 接收（Oral & 杰出论文奖 🏆）"
@@ -147,7 +147,7 @@ export const activities = [
   },
   {
     id: 5,
-    date: "2026",
+    date: "2026.04",
     title: {
       en: "1 paper accepted by ICML 2026",
       zh: "1 篇论文被 ICML 2026 接收"
@@ -161,7 +161,7 @@ export const activities = [
   },
   {
     id: 4,
-    date: "2026",
+    date: "2025.11",
     title: {
       en: "2 papers accepted by AAAI 2026",
       zh: "2 篇论文被 AAAI 2026 接收"
@@ -179,7 +179,7 @@ export const activities = [
   },
   {
     id: 1,
-    date: "2025",
+    date: "2025.07",
     title: {
       en: "1 paper accepted by ACM MM 2025",
       zh: "1 篇论文被 ACM MM 2025 接收"
@@ -221,7 +221,7 @@ export const activities = [
   },
   {
     id: 16,
-    date: "2025",
+    date: "2025.05",
     title: {
       en: "1 paper accepted by ICML 2025",
       zh: "1 篇论文被 ICML 2025 接收"
@@ -235,7 +235,7 @@ export const activities = [
   },
   {
     id: 17,
-    date: "2025",
+    date: "2025.02",
     title: {
       en: "2 papers accepted by CVPR 2025",
       zh: "2 篇论文被 CVPR 2025 接收"
@@ -271,7 +271,7 @@ export const activities = [
   },
   {
     id: 7,
-    date: "2024",
+    date: "2024.09",
     title: {
       en: "2 papers accepted by NeurIPS 2024",
       zh: "2 篇论文被 NeurIPS 2024 接收"
@@ -289,7 +289,7 @@ export const activities = [
   },
   {
     id: 8,
-    date: "2024",
+    date: "2024.07",
     title: {
       en: "1 paper accepted by ECCV 2024",
       zh: "1 篇论文被 ECCV 2024 接收"
@@ -303,7 +303,7 @@ export const activities = [
   },
   {
     id: 10,
-    date: "2023",
+    date: "2023.07",
     title: {
       en: "1 paper accepted by ICCV 2023",
       zh: "1 篇论文被 ICCV 2023 接收"
@@ -317,7 +317,7 @@ export const activities = [
   },
   {
     id: 9,
-    date: "2022",
+    date: "2022.03",
     title: {
       en: "1 paper accepted by CVPR 2022",
       zh: "1 篇论文被 CVPR 2022 接收"
@@ -331,7 +331,7 @@ export const activities = [
   },
   {
     id: 11,
-    date: "2021",
+    date: "2020.12",
     title: {
       en: "1 paper accepted by AAAI 2021",
       zh: "1 篇论文被 AAAI 2021 接收"
@@ -345,7 +345,7 @@ export const activities = [
   },
   {
     id: 12,
-    date: "2020",
+    date: "2020.12",
     title: {
       en: "1 paper accepted by IJCV 2020",
       zh: "1 篇论文被 IJCV 2020 接收"

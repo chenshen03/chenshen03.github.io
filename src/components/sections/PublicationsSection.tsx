@@ -1,14 +1,18 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { publications } from '../../store/mockData';
 import Collapse from '../Collapse';
-import { FileText, ExternalLink, Code, Play } from 'lucide-react';
+import { FileText, ExternalLink, Code, Play, ChevronDown, ChevronUp } from 'lucide-react';
 
 const linkClass = 'inline-flex items-center px-3 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-200 bg-gray-100 dark:bg-gray-700 rounded-md hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors';
+
+const PREVIEW_COUNT = 10;
 
 const PublicationsSection: React.FC = () => {
   const { t, i18n } = useTranslation();
   const lang = i18n.language?.startsWith('zh') ? 'zh' : 'en';
+  const [expanded, setExpanded] = useState(false);
+  const visible = expanded ? publications : publications.slice(0, PREVIEW_COUNT);
 
   return (
     <section id="publications" className="space-y-6">
@@ -18,7 +22,7 @@ const PublicationsSection: React.FC = () => {
       </h2>
       
       <div className="space-y-4">
-        {publications.map((pub) => (
+        {visible.map((pub) => (
           <Collapse 
             key={pub.id}
             title={
@@ -91,6 +95,16 @@ const PublicationsSection: React.FC = () => {
           </Collapse>
         ))}
       </div>
+      {publications.length > PREVIEW_COUNT && (
+        <button
+          type="button"
+          onClick={() => setExpanded((open) => !open)}
+          className="w-full py-2.5 inline-flex items-center justify-center gap-1 text-sm font-medium text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors"
+        >
+          {expanded ? t('sections.collapse') : t('sections.view_more')}
+          {expanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+        </button>
+      )}
     </section>
   );
 };
