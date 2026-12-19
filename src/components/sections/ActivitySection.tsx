@@ -24,15 +24,15 @@ const ActivitySection: React.FC = () => {
           <Collapse 
             key={activity.id}
             title={
-              <div className="flex flex-col gap-1 sm:flex-row sm:items-start sm:gap-4">
-                <span className="min-w-0 flex-1 text-gray-900 dark:text-white font-semibold">
-                  {activity.title[lang] || activity.title.en}
-                </span>
-                <span className="flex shrink-0 items-center whitespace-nowrap text-sm font-normal text-gray-500 dark:text-gray-400 sm:pt-0.5">
-                  <Calendar size={14} className="mr-1 shrink-0" />
-                  {activity.date}
-                </span>
-              </div>
+              <span className="text-gray-900 dark:text-white font-semibold">
+                {activity.title[lang] || activity.title.en}
+              </span>
+            }
+            trailing={
+              <span className="inline-flex items-center font-normal text-gray-500 dark:text-gray-400">
+                <Calendar size={14} className="mr-1 shrink-0" />
+                {activity.date}
+              </span>
             }
           >
             {activity.papers ? (
