@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { profileData } from '../store/mockData';
+import avatarFallback from '../assets/avatar-fallback.svg';
 import { Mail, Github, GraduationCap } from 'lucide-react';
 import { motion } from 'framer-motion';
 
@@ -25,7 +26,10 @@ const ProfileCard: React.FC = () => {
                 alt={profileData.name[lang] || profileData.name.en}
                 className="w-full h-full object-cover"
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = 'https://via.placeholder.com/150';
+                  const img = e.currentTarget;
+                  if (img.dataset.fallback === '1') return;
+                  img.dataset.fallback = '1';
+                  img.src = avatarFallback;
                 }}
                 style={{
                   fontSize: "16px",

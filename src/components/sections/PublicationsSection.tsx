@@ -2,11 +2,13 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { publications } from '../../store/mockData';
 import Collapse from '../Collapse';
-import { FileText, ExternalLink, Code } from 'lucide-react';
+import { FileText, ExternalLink, Code, Play } from 'lucide-react';
+
+const linkClass = 'inline-flex items-center px-3 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-200 bg-gray-100 dark:bg-gray-700 rounded-md hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors';
 
 const PublicationsSection: React.FC = () => {
   const { t, i18n } = useTranslation();
-  const lang = i18n.language as 'en' | 'zh';
+  const lang = i18n.language?.startsWith('zh') ? 'zh' : 'en';
 
   return (
     <section id="publications" className="space-y-6">
@@ -40,7 +42,11 @@ const PublicationsSection: React.FC = () => {
                 <div className="mt-4 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-700">
                   <img 
                     src={pub.image} 
-                    alt={pub.showFullFigure ? `${pub.title[lang] || pub.title.en} (${lang === 'zh' ? '方法框架图' : 'framework diagram'})` : "Framework Diagram"}
+                    alt={lang === 'zh'
+                      ? `${pub.title.zh || pub.title.en}的方法框架图`
+                      : `Framework diagram of ${pub.title.en}`}
+                    loading="lazy"
+                    decoding="async"
                     className={pub.showFullFigure ? "w-full h-auto" : "w-full h-auto object-cover max-h-96"}
                   />
                 </div>
@@ -52,19 +58,24 @@ const PublicationsSection: React.FC = () => {
               </p>
               
               <div className="flex flex-wrap gap-3 pt-2">
-                {pub.links.pdf && (
-                  <a href={pub.links.pdf} className="inline-flex items-center px-3 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-200 bg-gray-100 dark:bg-gray-700 rounded-md hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+                {'pdf' in pub.links && pub.links.pdf && (
+                  <a href={pub.links.pdf} target="_blank" rel="noopener noreferrer" className={linkClass}>
                     <FileText size={16} className="mr-2" /> PDF
                   </a>
                 )}
-                {pub.links.code && (
-                  <a href={pub.links.code} className="inline-flex items-center px-3 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-200 bg-gray-100 dark:bg-gray-700 rounded-md hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+                {'code' in pub.links && pub.links.code && (
+                  <a href={pub.links.code} target="_blank" rel="noopener noreferrer" className={linkClass}>
                     <Code size={16} className="mr-2" /> Code
                   </a>
                 )}
-                {pub.links.project && (
-                  <a href={pub.links.project} className="inline-flex items-center px-3 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-200 bg-gray-100 dark:bg-gray-700 rounded-md hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+                {'project' in pub.links && pub.links.project && (
+                  <a href={pub.links.project} target="_blank" rel="noopener noreferrer" className={linkClass}>
                     <ExternalLink size={16} className="mr-2" /> Project Page
+                  </a>
+                )}
+                {'demo' in pub.links && pub.links.demo && (
+                  <a href={pub.links.demo} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                    <Play size={16} className="mr-2" /> Demo
                   </a>
                 )}
               </div>

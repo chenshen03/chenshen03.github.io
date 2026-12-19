@@ -12,9 +12,15 @@ i18n
       en: { translation: en },
       zh: { translation: zh },
     },
+    supportedLngs: ['en', 'zh'],
     fallbackLng: 'en',
+    load: 'languageOnly',
     interpolation: {
       escapeValue: false,
+    },
+    detection: {
+      order: ['localStorage', 'navigator', 'htmlTag'],
+      caches: ['localStorage'],
     },
   });
 

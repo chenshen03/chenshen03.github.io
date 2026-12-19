@@ -1,21 +1,21 @@
-import avatarImg from '../assets/avatar.jpg';
-import paper2025ACMMMDITL from '../assets/paper/2025-ACMMM-DITL.png';
-import paper2025ICMLEffort from '../assets/paper/2025-ICML-Effort.png';
-import paper2025CVPRVLFFD from '../assets/paper/2025-CVPR-VLFFD.png';
-import paper2025IJCVHDP from '../assets/paper/2025-IJCV-HDP.png';
-import paper2025IJCVMPSL from '../assets/paper/2025-IJCV-MPSL.png';
-import paper2024NeurIPSDF40 from '../assets/paper/2024-NeurIPS-DF40.png';
-import paper2024DiffusionFake from '../assets/paper/2024-NeurIPS-DiffusionFake.png';
-import paper2024ECCVFFDN from '../assets/paper/2024-ECCV-FFDN.png';
-import paper2022CVPRRECCE from '../assets/paper/2022-CVPR-RECCE.png';
-import paper2021AAAILRL from '../assets/paper/2021-AAAI-LRL.png';
-import paper2020IJCVHMOH from '../assets/paper/2020-IJCV-HMOH.png';
-import paper2020TIPSOH from '../assets/paper/2020-TIP-SOH.png';
-import paper2026ICMLGenShield from '../assets/paper/2026-ICML-GenShield.png';
-import paper2026ACMMMForgeryVCR from '../assets/paper/2026-ACMMM-ForgeryVCR.png';
+import avatarImg from '../assets/avatar.webp';
+import paper2025ACMMMDITL from '../assets/paper/2025-ACMMM-DITL.webp';
+import paper2025ICMLEffort from '../assets/paper/2025-ICML-Effort.webp';
+import paper2025CVPRVLFFD from '../assets/paper/2025-CVPR-VLFFD.webp';
+import paper2025IJCVHDP from '../assets/paper/2025-IJCV-HDP.webp';
+import paper2025IJCVMPSL from '../assets/paper/2025-IJCV-MPSL.webp';
+import paper2024NeurIPSDF40 from '../assets/paper/2024-NeurIPS-DF40.webp';
+import paper2024DiffusionFake from '../assets/paper/2024-NeurIPS-DiffusionFake.webp';
+import paper2024ECCVFFDN from '../assets/paper/2024-ECCV-FFDN.webp';
+import paper2022CVPRRECCE from '../assets/paper/2022-CVPR-RECCE.webp';
+import paper2021AAAILRL from '../assets/paper/2021-AAAI-LRL.webp';
+import paper2020IJCVHMOH from '../assets/paper/2020-IJCV-HMOH.webp';
+import paper2020TIPSOH from '../assets/paper/2020-TIP-SOH.webp';
+import paper2026ICMLGenShield from '../assets/paper/2026-ICML-GenShield.webp';
+import paper2026ACMMMForgeryVCR from '../assets/paper/2026-ACMMM-ForgeryVCR.webp';
 
-import paper2027ICLRCCTTD from '../assets/paper/2027-ICLR-CCTTD.png';
-import paper2027ICLRForensicCPN from '../assets/paper/2027-ICLR-ForensicCPN.png';
+import paper2027ICLRCCTTD from '../assets/paper/2027-ICLR-CCTTD.webp';
+import paper2027ICLRForensicCPN from '../assets/paper/2027-ICLR-ForensicCPN.webp';
 
 const iclr2027Titles = {
   confidenceCalibration: {
@@ -34,8 +34,8 @@ export const profileData = {
     zh: "陈燊"
   },
   title: {
-    en: "Senior Algorithm Researcher",
-    zh: "高级算法研究员"
+    en: "Security Forensics Algorithm Owner",
+    zh: "安全鉴伪算法负责人"
   },
   university: {
     en: "Tencent Youtu Lab",
@@ -52,7 +52,7 @@ export const profileData = {
         { text: "FaceID", url: "https://cloud.tencent.com/product/faceid?Is=sdk-topnav" },
         { text: ", and I open-sourced " },
         { text: "TFace", url: "https://github.com/Tencent/TFace" },
-        { text: " (1.5K stars)." }
+        { text: " (1,523 stars)." }
       ],
       [{ text: "I have published 20+ papers at top venues including CVPR, ICCV, ECCV, AAAI, ICML, and IJCV, with 3,600 citations on Google Scholar. In the image forensics community, I have earned 2 first-place finishes and 4 runner-up awards in international competitions, including the Deepfake Detection and Deepfake Attribution challenges." }]
     ],
@@ -65,14 +65,14 @@ export const profileData = {
         { text: "人脸核身", url: "https://cloud.tencent.com/product/faceid?Is=sdk-topnav" },
         { text: "等商业化产品，开源" },
         { text: "TFace", url: "https://github.com/Tencent/TFace" },
-        { text: "项目（1.5K stars）。" }
+        { text: "项目（1,523 stars）。" }
       ],
       [{ text: "在 CVPR、ICCV、ECCV、AAAI、ICML、IJCV 等顶级会议和期刊发表论文 20 余篇，Google Scholar 引用量为 3600 次。在图像取证领域累计获得 2 次国际竞赛冠军、4 次竞赛亚军，包括 Deepfake 检测、Deepfake 溯源等赛事冠军。" }]
     ]
   },
   interests: {
     en: ["MLLM", "Agent", "Image Forensics", "Deepfake Detection", "AIGC Detection"],
-    zh: ["多模态大模型", "图像取证", "深度伪造检测", "AIGC检测"]
+    zh: ["多模态大模型", "智能体", "图像取证", "深度伪造检测", "AIGC检测"]
   },
   education: [
     {
@@ -81,8 +81,8 @@ export const profileData = {
         zh: "腾讯优图实验室"
       },
       degree: {
-        en: "Senior Researcher",
-        zh: "高级研究员"
+        en: "Security Forensics Algorithm Owner",
+        zh: "安全鉴伪算法负责人"
       },
       year: {
         en: "2021 - Present",
@@ -101,6 +101,17 @@ export const profileData = {
       year: "2018 - 2021",
       lab: { name: "MAC Lab", url: "https://mac.xmu.edu.cn/" },
       supervisor: { name: "Rongrong Ji", url: "https://mac.xmu.edu.cn/rrji/" }
+    },
+    {
+      school: {
+        en: "Fuzhou University",
+        zh: "福州大学"
+      },
+      degree: {
+        en: "B.S.",
+        zh: "学士"
+      },
+      year: "2018"
     }
   ],
   social: {
@@ -124,8 +135,8 @@ export const activities = [
     id: 14,
     date: "2026",
     title: {
-      en: "1 paper accepted by ACMMM 2026 (Oral & Outstanding Paper Award 🏆)",
-      zh: "1 篇论文被 ACMMM 2026 接收（Oral & 杰出论文奖 🏆）"
+      en: "1 paper accepted by ACM MM 2026 (Oral & Outstanding Paper Award 🏆)",
+      zh: "1 篇论文被 ACM MM 2026 接收（Oral & 杰出论文奖 🏆）"
     },
     papers: [
       {
@@ -152,7 +163,7 @@ export const activities = [
     id: 4,
     date: "2026",
     title: {
-      en: "2 paper accepted by AAAI 2026",
+      en: "2 papers accepted by AAAI 2026",
       zh: "2 篇论文被 AAAI 2026 接收"
     },
     papers: [
@@ -170,8 +181,8 @@ export const activities = [
     id: 1,
     date: "2025",
     title: {
-      en: "1 paper accepted by ACMMM 2025",
-      zh: "1 篇论文被 ACMMM 2025 接收"
+      en: "1 paper accepted by ACM MM 2025",
+      zh: "1 篇论文被 ACM MM 2025 接收"
     },
     papers: [
       {
@@ -209,7 +220,7 @@ export const activities = [
     ]
   },
   {
-    id: 4,
+    id: 16,
     date: "2025",
     title: {
       en: "1 paper accepted by ICML 2025",
@@ -217,13 +228,13 @@ export const activities = [
     },
     papers: [
       {
-        en: "Effort: Efficient orthogonal modeling for generalizable ai-generated image detection",
+        en: "Effort: Efficient Orthogonal Modeling for Generalizable AI-Generated Image Detection",
         zh: "Effort：高效正交建模用于通用AI生成图像检测"
       }
     ]
   },
   {
-    id: 5,
+    id: 17,
     date: "2025",
     title: {
       en: "2 papers accepted by CVPR 2025",
@@ -235,7 +246,7 @@ export const activities = [
         zh: "通过即插即用泛化深度伪造视频检测：视频级混合和时空适配器调优"
       },
       {
-        en: "Towards general visual-linguistic face forgery detection",
+        en: "Towards General Visual-Linguistic Face Forgery Detection",
         zh: "面向通用视觉-语言人脸伪造检测"
       }
     ]
@@ -249,7 +260,7 @@ export const activities = [
     },
     papers: [
       {
-        en: "Continual face forgery detection via historical distribution preserving",
+        en: "Continual Face Forgery Detection via Historical Distribution Preserving",
         zh: "通过保留历史分布进行持续人脸伪造检测"
       },
       {
@@ -267,12 +278,12 @@ export const activities = [
     },
     papers: [
       {
-        en: "Df40: Toward next-generation deepfake detection",
-        zh: "Df40：迈向下一代深度伪造检测"
+        en: "DF40: Toward Next-Generation Deepfake Detection",
+        zh: "DF40：迈向下一代深度伪造检测"
       },
       {
-        en: "Diffusionfake: Enhancing generalization in deepfake detection via guided stable diffusion",
-        zh: "Diffusionfake：通过引导稳定扩散增强深度伪造检测的泛化能力"
+        en: "DiffusionFake: Enhancing Generalization in Deepfake Detection via Guided Stable Diffusion",
+        zh: "DiffusionFake：通过引导稳定扩散增强深度伪造检测的泛化能力"
       }
     ]
   },
@@ -285,22 +296,8 @@ export const activities = [
     },
     papers: [
       {
-        en: "Enhancing tampered text detection through frequency feature fusion and decomposition",
+        en: "Enhancing Tampered Text Detection Through Frequency Feature Fusion and Decomposition",
         zh: "通过频率特征融合和分解增强篡改文本检测"
-      }
-    ]
-  },
-  {
-    id: 9,
-    date: "2022",
-    title: {
-      en: "1 paper accepted by CVPR 2022",
-      zh: "1 篇论文被 CVPR 2022 接收"
-    },
-    papers: [
-      {
-        en: "End-to-end reconstruction-classification learning for face forgery detection",
-        zh: "用于人脸伪造检测的端到端重建-分类学习"
       }
     ]
   },
@@ -315,6 +312,20 @@ export const activities = [
       {
         en: "Contrastive pseudo learning for open-world deepfake attribution",
         zh: "用于开放世界深度伪造归因的对比伪学习"
+      }
+    ]
+  },
+  {
+    id: 9,
+    date: "2022",
+    title: {
+      en: "1 paper accepted by CVPR 2022",
+      zh: "1 篇论文被 CVPR 2022 接收"
+    },
+    papers: [
+      {
+        en: "End-to-End Reconstruction-Classification Learning for Face Forgery Detection",
+        zh: "用于人脸伪造检测的端到端重建-分类学习"
       }
     ]
   },
@@ -402,7 +413,7 @@ export const publications = [
       zh: "ForgeryVCR：通过 MLLM 中高效取证工具进行视觉中心推理的图像伪造检测与定位"
     },
     authors: "Y Wang, S Chen, H Wang, R Peng, T Yao, S Tan, C Chen, B Li, S Ding",
-    conference: "ACMMM 2026 (Oral & Outstanding Paper Award 🏆)",
+    conference: "ACM MM 2026 (Oral & Outstanding Paper Award 🏆)",
     year: 2026,
     abstract: {
       en: "Existing Multimodal Large Language Models (MLLMs) for image forgery detection and localization predominantly operate under a text-centric Chain-of-Thought (CoT) paradigm. However, forcing these models to textually characterize imperceptible low-level tampering traces inevitably leads to hallucinations, as linguistic modalities are insufficient to capture such fine-grained pixel-level inconsistencies. To overcome this, we propose ForgeryVCR, a framework that incorporates a forensic toolbox to materialize imperceptible traces into explicit visual intermediates via Visual-Centric Reasoning. To enable efficient tool utilization, we introduce a Strategic Tool Learning post-training paradigm, encompassing gain-driven trajectory construction for Supervised Fine-Tuning (SFT) and subsequent Reinforcement Learning (RL) optimization guided by a tool utility reward. This paradigm empowers the MLLM to act as a proactive decision-maker, learning to spontaneously invoke multi-view reasoning paths including local zoom-in for fine-grained inspection and the analysis of invisible inconsistencies in compression history, noise residuals, and frequency domains. Extensive experiments reveal that ForgeryVCR achieves state-of-the-art (SOTA) performance in both detection and localization tasks, demonstrating superior generalization and robustness with minimal tool redundancy.",
@@ -444,10 +455,10 @@ export const publications = [
       zh: "DITL2：双阶段不变性迁移学习用于通用文档图像篡改定位"
     },
     authors: "S Li, Y Guo, S Chen, B Li, K Lin, C Chen, H Li, T Yao, S Ding",
-    conference: "ACMMM 2025",
+    conference: "ACM MM 2025",
     year: 2025,
     abstract: {
-      en: "Document Image Tampering Localization (DITL) advances considerably, yet achieving robust cross-dataset generalization remains a formidable challenge for practical applications. Expanding existing document datasets for training is labor-intensive, making it appealing to incorporate data from non-document domains such as natural scene images. However, domain-specific variations, including differences in color distribution and texture, compromise the performance of joint training. To address this issue, we propose DITL2, aDual-stage Invariance Transfer Learning framework for DocumentImage Tampering Localization that consists of Cross-Domain Invariance Pre-training (CDIP) and Frequency Decoupling Parameter Adaptation (FDPA). In the pre-training stage, CDIP employs style transfer and texture consistency learning to suppress domainspecific influences from tampered natural scene images, and tampering trace commonality learning to acquire domain-invariant features. In the fine-tuning stage, FDPA adapts the parameters of the pre-trained model, leveraging the general knowledge from the pre-trained model to address DITL tasks while reducing the risk of overfitting. Experiments show that this approach effectively leverages external data resources to boost model performance, achieving state-of-the-art results across a variety of cross-dataset settings.",
+      en: "Document Image Tampering Localization (DITL) advances considerably, yet achieving robust cross-dataset generalization remains a formidable challenge for practical applications. Expanding existing document datasets for training is labor-intensive, making it appealing to incorporate data from non-document domains such as natural scene images. However, domain-specific variations, including differences in color distribution and texture, compromise the performance of joint training. To address this issue, we propose DITL2, a Dual-stage Invariance Transfer Learning framework for Document Image Tampering Localization that consists of Cross-Domain Invariance Pre-training (CDIP) and Frequency Decoupling Parameter Adaptation (FDPA). In the pre-training stage, CDIP employs style transfer and texture consistency learning to suppress domain-specific influences from tampered natural scene images, and tampering trace commonality learning to acquire domain-invariant features. In the fine-tuning stage, FDPA adapts the parameters of the pre-trained model, leveraging the general knowledge from the pre-trained model to address DITL tasks while reducing the risk of overfitting. Experiments show that this approach effectively leverages external data resources to boost model performance, achieving state-of-the-art results across a variety of cross-dataset settings.",
       zh: "文档图像篡改定位（DITL）取得了显著进展，但实现跨数据集的鲁棒泛化仍然是实际应用中的一个严峻挑战。扩展现有文档数据集进行训练是劳动密集型的，因此将非文档域（如自然场景图像）的数据纳入训练是很有吸引力的。然而，域特定的变化，包括颜色分布和纹理的差异，会破坏联合训练的性能。为了解决这个问题，我们提出了DITL2，一个双阶段不变性迁移学习框架，用于文档图像篡改定位，由跨域不变性预训练（CDIP）和频率解耦参数适应（FDPA）组成。在预训练阶段，CDIP采用风格迁移和纹理一致性学习来抑制篡改的自然场景图像中的域特定影响，以及篡改痕迹共同学习来获取域不变特征。在微调阶段，FDPA适应预训练模型的参数，利用预训练模型的通用知识来解决DITL任务，同时降低过拟合的风险。实验表明，这种方法有效地利用外部数据资源来提升模型性能，在各种跨域设置上实现了最先进的性能。"
     },
     links: {
@@ -459,7 +470,7 @@ export const publications = [
   {
     id: "p2025_2",
     title: {
-      en: "Effort: Efficient orthogonal modeling for generalizable ai-generated image detection",
+      en: "Effort: Efficient Orthogonal Modeling for Generalizable AI-Generated Image Detection",
       zh: "Effort：高效正交建模用于通用AI生成图像检测"
     },
     authors: "Z Yan, J Wang, Z Wang, P Jin, KY Zhang, S Chen, T Yao, S Ding, B Wu, L Yuan",
@@ -479,7 +490,7 @@ export const publications = [
   {
     id: "p2025_3",
     title: {
-      en: "Towards general visual-linguistic face forgery detection",
+      en: "Towards General Visual-Linguistic Face Forgery Detection",
       zh: "面向通用视觉-语言人脸伪造检测"
     },
     authors: "K Sun, S Chen, T Yao, Z Zhou, J Ji, X Sun, CW Lin, R Ji",
@@ -499,7 +510,7 @@ export const publications = [
   {
     id: "p2025_4",
     title: {
-      en: "Continual face forgery detection via historical distribution preserving",
+      en: "Continual Face Forgery Detection via Historical Distribution Preserving",
       zh: "通过保留历史分布进行持续人脸伪造检测"
     },
     authors: "K Sun, S Chen, T Yao, X Sun, S Ding, R Ji",
@@ -526,7 +537,7 @@ export const publications = [
     conference: "IJCV 2025",
     year: 2025,
     abstract: {
-      en: "The challenge in sourcing attribution for forgery faces has gained widespread attention due to the rapid development of generative techniques.While many recent works have taken essential steps on GAN-generated faces,more threatening attacks related to identity swapping or diffusion models are still overlooked. And the forgery traces hidden in unknown attacks from the open-world unlabeled faces remain under-explored. To push the related frontier research, we introduce a novel task named Open-World DeepFake Attribution, and the corresponding benchmark OW-DFA++, which aims to evaluate attribution performance against various types of fake faces in open-world scenarios. Meanwhile, we propose a Multi-Perspective Sensory Learning (MPSL) framework that aims to address the challenge of OW-DFA++. Since different forged faces have different tampering regions and frequency artifacts, we introduce theMulti-PerceptionVoting (MPV)module, which aligns inter-sample features based on global, multi-scale local, and frequency relations. The MPV module effectively filters and groups together samples belonging to the same attack type. Pseudo-labeling is another common and effective strategy in semi-supervised learning tasks, and we propose the Confidence-Adaptive Pseudo-labeling (CAP) module, using soft pseudo-labeling to enhance the class compactness and mitigate pseudo-noise induced by similar novel attack methods. The CAP module imposes strong constraints and adaptively filters samples with high uncertainty to improve the accuracy of the pseudo-labeling. In addition, we extend the MPSL framework with a multi-stage paradigm that leverages pre-train technique and iterative learning to further enhance traceability performance. Extensive experiments and visualizations verify the superiority of our proposed method on the OW-DFA++ and demonstrate the interpretability of the deepfake attribution task and its impact on improving the security of the deepfake detection area.",
+      en: "The challenge in sourcing attribution for forgery faces has gained widespread attention due to the rapid development of generative techniques. While many recent works have taken essential steps on GAN-generated faces, more threatening attacks related to identity swapping or diffusion models are still overlooked. And the forgery traces hidden in unknown attacks from the open-world unlabeled faces remain under-explored. To push the related frontier research, we introduce a novel task named Open-World DeepFake Attribution, and the corresponding benchmark OW-DFA++, which aims to evaluate attribution performance against various types of fake faces in open-world scenarios. Meanwhile, we propose a Multi-Perspective Sensory Learning (MPSL) framework that aims to address the challenge of OW-DFA++. Since different forged faces have different tampering regions and frequency artifacts, we introduce the Multi-Perception Voting (MPV) module, which aligns inter-sample features based on global, multi-scale local, and frequency relations. The MPV module effectively filters and groups together samples belonging to the same attack type. Pseudo-labeling is another common and effective strategy in semi-supervised learning tasks, and we propose the Confidence-Adaptive Pseudo-labeling (CAP) module, using soft pseudo-labeling to enhance the class compactness and mitigate pseudo-noise induced by similar novel attack methods. The CAP module imposes strong constraints and adaptively filters samples with high uncertainty to improve the accuracy of the pseudo-labeling. In addition, we extend the MPSL framework with a multi-stage paradigm that leverages pre-train technique and iterative learning to further enhance traceability performance. Extensive experiments and visualizations verify the superiority of our proposed method on the OW-DFA++ and demonstrate the interpretability of the deepfake attribution task and its impact on improving the security of the deepfake detection area.",
       zh: "由于生成技术的迅速发展，伪造人脸溯源的挑战引起了广泛关注。尽管许多近期的研究在GAN生成的人脸方面取得了重要进展，但与身份互换或扩散模型相关的更具威胁性的攻击仍然被忽视。此外，来自开放世界未标记人脸的未知攻击中隐藏的伪造痕迹仍未得到充分研究。为了推动相关前沿研究，我们引入了一个名为开放世界深度伪造溯源的新任务，以及相应的基准测试OW-DFA++，旨在评估在开放世界场景下针对各种类型假脸的溯源性能。同时，我们提出了一个多视角感知学习（MPSL）框架，以应对OW-DFA++的挑战。由于不同伪造人脸具有不同的篡改区域和频率伪影，我们引入了多感知投票（MPV）模块，该模块基于全局、多尺度局部和频率关系对样本间特征进行对齐。MPV模块有效地筛选并聚集属于同一种攻击类型的样本。伪标签是半监督学习任务中常见且有效的策略，我们提出了置信度自适应伪标签（CAP）模块，使用软伪标签来增强类别紧凑性，并减轻由类似新型攻击方法引起的伪噪声。CAP模块施加了强约束，并自适应地筛选具有高不确定性的样本，以提高伪标签的准确性。此外，我们通过采用预训练技术和迭代学习的多阶段范式扩展了MPSL框架，以进一步增强可追溯性性能。广泛的实验和可视化验证了我们提出的方法在OW-DFA++上的优越性，并展示了深度伪造溯源任务的可解释性及其对提高深度伪造检测领域安全性的影响。"
     },
     links: {
@@ -539,14 +550,14 @@ export const publications = [
   {
     id: "p2024_1",
     title: {
-      en: "Df40: Toward next-generation deepfake detection",
-      zh: "Df40：迈向下一代深度伪造检测"
+      en: "DF40: Toward Next-Generation Deepfake Detection",
+      zh: "DF40：迈向下一代深度伪造检测"
     },
     authors: "Z Yan, T Yao, S Chen, Y Zhao, X Fu, J Zhu, D Luo, C Wang, S Ding, Y Wu...",
     conference: "NeurIPS 2024",
     year: 2024,
     abstract: {
-      en: "We propose a new comprehensive benchmark to revolutionize the current deepfake detection field to the next generation. Predominantly, existing works identify top-notch detection algorithms and models by adhering to the common practice: training detectors on one specific dataset (e.g., FF++ [62]) and testing them on other prevalent deepfake datasets. This protocol is often regarded as a 'golden compass' for navigating SoTA detectors. But can these stand-out 'winners' be truly applied to tackle the myriad of realistic and diverse deepfakes lurking in the real world? If not, what underlying factors contribute to this gap? In this work, we found the dataset (both train and test) can be the 'primary culprit' due to the following: (1) forgery diversity: Deepfake techniques are commonly referred to as both face forgery (face-swapping and face-reenactment) and entire face synthesis (especially face). Most existing datasets only contain partial types of them, with limited forgery methods implemented (e.g., 2 swapping and 2 reenactment methods in FF++); (2) forgery realism: The dominated training dataset, FF++, contains out-of-date forgery techniques from the past four years. 'Honing skills' on these forgeries makes it difficult to guarantee effective detection generalization toward nowadays’ SoTA deepfakes; (3) evaluation protocol: Most detection works perform evaluations on one type, e.g., training and testing on face-swapping types only, which hinders the development of universal deepfake detectors. To address this dilemma, we construct a highly diverse and large-scale deepfake detection dataset called DF40, which comprises 40 distinct deepfake techniques (10 times larger than FF++). We then conduct comprehensive evaluations using4 standard evaluation protocols and 8 representative detection methods, resulting in over 2,000 evaluations. Through these evaluations, we provide an extensive analysis from various perspectives, leading to 7 new insightful findings contributing to the field. We also open up 4 valuable yet previously underexplored research questions to inspire future works.",
+      en: "We propose a new comprehensive benchmark to revolutionize the current deepfake detection field to the next generation. Predominantly, existing works identify top-notch detection algorithms and models by adhering to the common practice: training detectors on one specific dataset (e.g., FF++ [62]) and testing them on other prevalent deepfake datasets. This protocol is often regarded as a 'golden compass' for navigating SoTA detectors. But can these stand-out 'winners' be truly applied to tackle the myriad of realistic and diverse deepfakes lurking in the real world? If not, what underlying factors contribute to this gap? In this work, we found the dataset (both train and test) can be the 'primary culprit' due to the following: (1) forgery diversity: Deepfake techniques are commonly referred to as both face forgery (face-swapping and face-reenactment) and entire face synthesis (especially face). Most existing datasets only contain partial types of them, with limited forgery methods implemented (e.g., 2 swapping and 2 reenactment methods in FF++); (2) forgery realism: The dominated training dataset, FF++, contains out-of-date forgery techniques from the past four years. 'Honing skills' on these forgeries makes it difficult to guarantee effective detection generalization toward nowadays’ SoTA deepfakes; (3) evaluation protocol: Most detection works perform evaluations on one type, e.g., training and testing on face-swapping types only, which hinders the development of universal deepfake detectors. To address this dilemma, we construct a highly diverse and large-scale deepfake detection dataset called DF40, which comprises 40 distinct deepfake techniques (10 times larger than FF++). We then conduct comprehensive evaluations using 4 standard evaluation protocols and 8 representative detection methods, resulting in over 2,000 evaluations. Through these evaluations, we provide an extensive analysis from various perspectives, leading to 7 new insightful findings contributing to the field. We also open up 4 valuable yet previously underexplored research questions to inspire future works.",
       zh: "我们提出一个新的综合基准测试，旨在将当前的深度伪造检测领域推向新一代。目前，大多数现有研究通过以下常见做法来识别顶尖的检测算法和模型：在一个特定数据集（例如FF++ [62]）上训练检测器，并在其他流行的深度伪造数据集上进行测试。这种协议通常被视为导航最先进检测器的“黄金指南”。然而，这些脱颖而出的“优胜者”是否真的能够应对现实世界中潜伏的众多真实且多样化的深度伪造内容呢？如果不是，是什么潜在因素导致了这种差距呢？在本研究中，我们发现数据集（包括训练集和测试集）可能是“主要罪魁祸首”，原因如下：（1）伪造多样性：深度伪造技术通常包括人脸伪造（换脸和表情重演）以及完整人脸合成（尤其是人脸）。大多数现有数据集仅包含其中的部分类型，并且实施的伪造方法有限（例如，FF++中仅有2种换脸和2种表情重演方法）；（2）伪造真实性：主导的训练数据集FF++包含过去四年中过时的伪造技术。在这些伪造内容上“磨练技能”使得难以保证对当今最先进深度伪造的有效检测泛化能力；（3）评估协议：大多数检测工作仅对一种类型进行评估，例如仅在换脸类型上进行训练和测试，这阻碍了通用深度伪造检测器的发展。为了解决这一困境，我们构建了一个高度多样化且大规模的深度伪造检测数据集，名为DF40，包含40种不同的深度伪造技术（是FF++的10倍）。然后，我们使用4种标准评估协议和8种代表性检测方法进行了全面评估，总共进行了超过2000次评估。通过这些评估，我们从不同角度进行了广泛分析，得出了7个新的有洞察力的发现，为该领域做出了贡献。我们还提出了4个有价值但此前未被充分研究的研究问题，以启发未来的研究工作。"
     },
     links: {
@@ -559,8 +570,8 @@ export const publications = [
   {
     id: "p2024_2",
     title: {
-      en: "Diffusionfake: Enhancing generalization in deepfake detection via guided stable diffusion",
-      zh: "Diffusionfake：通过引导稳定扩散增强深度伪造检测的泛化能力"
+      en: "DiffusionFake: Enhancing Generalization in Deepfake Detection via Guided Stable Diffusion",
+      zh: "DiffusionFake：通过引导稳定扩散增强深度伪造检测的泛化能力"
     },
     authors: "K Sun, S Chen, T Yao, H Liu, X Sun, S Ding, R Ji",
     conference: "NeurIPS 2024",
@@ -579,14 +590,14 @@ export const publications = [
   {
     id: "p2024_3",
     title: {
-      en: "Enhancing tampered text detection through frequency feature fusion and decomposition",
+      en: "Enhancing Tampered Text Detection Through Frequency Feature Fusion and Decomposition",
       zh: "通过频率特征融合和分解增强篡改文本检测"
     },
     authors: "Z Chen, S Chen, T Yao, K Sun, S Ding, X Lin, L Cao, R Ji",
     conference: "ECCV 2024",
     year: 2024,
     abstract: {
-      en: "Document image tampering poses a grave risk to the veracity of information, with potential consequences ranging from misinformation dissemination to financial and identity fraud. Current detection methods use frequency information to uncover tampering that is invisible to the naked eye. However, these methods often fail to integrate this information effectively, thereby compromising RGB detection capabilities and missing the high-frequency details necessary to detect subtle tampering. To address these gaps, we introduce a Feature Fusion and Decomposition Network (FFDN) that combines a Visual Enhancement Module (VEM) with a Wavelet-like Frequency Enhancement (WFE). Specifically, the VEM makes tampering traces visible while preserving the integrity of original RGB features using zero-initialized convolutions. Meanwhile, the WFE decomposes the features to explicitly retain high-frequency details that are often overlooked during downsampling, focusing on small but critical tampering clues. Rigorous testing on the DocTamper dataset confirms FFDN’s preeminence, significantly outperforming existing state-ofthe-art methods in detecting tampering.",
+      en: "Document image tampering poses a grave risk to the veracity of information, with potential consequences ranging from misinformation dissemination to financial and identity fraud. Current detection methods use frequency information to uncover tampering that is invisible to the naked eye. However, these methods often fail to integrate this information effectively, thereby compromising RGB detection capabilities and missing the high-frequency details necessary to detect subtle tampering. To address these gaps, we introduce a Feature Fusion and Decomposition Network (FFDN) that combines a Visual Enhancement Module (VEM) with a Wavelet-like Frequency Enhancement (WFE). Specifically, the VEM makes tampering traces visible while preserving the integrity of original RGB features using zero-initialized convolutions. Meanwhile, the WFE decomposes the features to explicitly retain high-frequency details that are often overlooked during downsampling, focusing on small but critical tampering clues. Rigorous testing on the DocTamper dataset confirms FFDN’s preeminence, significantly outperforming existing state-of-the-art methods in detecting tampering.",
       zh: "文档图像篡改对信息的真实性构成了严重威胁，其潜在后果包括错误信息传播、金融欺诈和身份盗窃等。现有的检测方法利用频率信息来发现肉眼难以察觉的篡改痕迹。然而，这些方法常常无法有效整合这些信息，从而削弱了RGB检测能力，并且遗漏了用于检测细微篡改所必需的高频细节。为了解决这些不足，我们引入了一种特征融合与分解网络（FFDN），它结合了视觉增强模块（VEM）和类似小波的频率增强（WFE）。具体而言，VEM通过零初始化卷积使篡改痕迹变得可见，同时保留原始RGB特征的完整性。与此同时，WFE分解特征以明确保留通常在下采样过程中被忽视的高频细节，专注于那些微小但关键的篡改线索。在DocTamper数据集上的严格测试证实了FFDN的卓越性能，其在检测篡改方面显著优于现有的最先进的方法。"
     },
     links: {
@@ -599,7 +610,7 @@ export const publications = [
   {
     id: "p2022_1",
     title: {
-      en: "End-to-end reconstruction-classification learning for face forgery detection",
+      en: "End-to-End Reconstruction-Classification Learning for Face Forgery Detection",
       zh: "用于人脸伪造检测的端到端重建-分类学习"
     },
     authors: "J Cao, C Ma, T Yao, S Chen, S Ding, X Yang",
@@ -642,7 +653,7 @@ export const publications = [
       zh: "基于Hadamard矩阵的在线哈希"
     },
     authors: "M Lin, R Ji, H Liu, X Sun, S Chen, Q Tian",
-    conference: "IJCV2020",
+    conference: "IJCV 2020",
     year: 2020,
     abstract: {
       en: "Online image hashing has attracted increasing research attention recently, which receives large-scale data in a streaming manner to update the hash functions on-the-fly. Its key challenge lies in the difficulty of balancing the learning timeliness and model accuracy. To this end, most works follow a supervised setting, i.e., using class labels to boost the hashing performance, which defects in two aspects: First, strong constraints, e.g., orthogonal or similarity preserving, are used, which however are typically relaxed and lead to large accuracy drop. Second, large amounts of training batches are required to learn the up-to-date hash functions, which largely increase the learning complexity. To handle the above challenges, a novel supervised online hashing scheme termed Hadamard Matrix Guided Online Hashing (HMOH) is proposed in this paper. Our key innovation lies in introducing Hadamard matrix, which is an orthogonal binary matrix built via Sylvester method. In particular, to release the need of strong constraints, we regard each column of Hadamard matrix as the target code for each class label, which by nature satisfies several desired properties of hashing codes. To accelerate the online training, LSH is first adopted to align the lengths of target code and to-be-learned binary code. We then treat the learning of hash functions as a set of binary classification problems to fit the assigned target code. Finally, extensive experiments demonstrate the superior accuracy and efficiency of the proposed method over various state-of-the-art methods.",
@@ -803,7 +814,7 @@ export const openSourceProjects = [
     id: 1,
     name: "TFace",
     url: "https://github.com/Tencent/TFace",
-    stars: "1.5k",
+    stars: "1,523",
     role: {
       en: "Core Contributor",
       zh: "核心贡献者"
@@ -817,7 +828,7 @@ export const openSourceProjects = [
     id: 2,
     name: "DeepFakeAttribution",
     url: "https://github.com/TencentYoutuResearch/OpenWorld-DeepFakeAttribution",
-    stars: "~100",
+    stars: "74",
     role: {
       en: "Core Contributor",
       zh: "核心贡献者"
@@ -825,6 +836,34 @@ export const openSourceProjects = [
     description: {
       en: "Open-world deepfake attribution research codebase by Tencent Youtu Research.",
       zh: "腾讯优图开源的开放世界 Deepfake 溯源研究代码库。"
+    }
+  },
+  {
+    id: 3,
+    name: "GenShield",
+    url: "https://github.com/zhipeixu/GenShield",
+    stars: "110",
+    role: {
+      en: "Co-author",
+      zh: "共同作者"
+    },
+    description: {
+      en: "Official implementation of the ICML 2026 paper on unified detection and artifact correction for AI-generated images.",
+      zh: "ICML 2026 论文的官方实现，面向 AI 生成图像的统一检测与伪影修正。"
+    }
+  },
+  {
+    id: 4,
+    name: "ForgeryVCR",
+    url: "https://github.com/youqiwong/ForgeryVCR",
+    stars: "34",
+    role: {
+      en: "Co-author",
+      zh: "共同作者"
+    },
+    description: {
+      en: "Official repository for ForgeryVCR, on visual-centric reasoning for image forgery detection and localization.",
+      zh: "ForgeryVCR 官方仓库，用视觉中心推理做图像伪造检测与定位。"
     }
   }
 ];

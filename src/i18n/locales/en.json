@@ -4,10 +4,12 @@
     "publications": "Publications",
     "awards": "Awards",
     "opensource": "Open Source",
-    "services": "Services"
+    "services": "Services",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu"
   },
   "profile": {
-    "role": "Senior Researcher",
+    "role": "Security Forensics Algorithm Owner",
     "about": "About Me",
     "interests": "Research Interests",
     "education": "Education & Experience",
@@ -26,5 +28,10 @@
   },
   "footer": {
     "copyright": "© 2026 Shen Chen. All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "This page does not exist, or it has been moved.",
+    "home": "Back to homepage"
   }
 }
