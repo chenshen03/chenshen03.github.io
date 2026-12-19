@@ -14,6 +14,20 @@ import paper2020TIPSOH from '../assets/paper/2020-TIP-SOH.png';
 import paper2026ICMLGenShield from '../assets/paper/2026-ICML-GenShield.png';
 import paper2026ACMMMForgeryVCR from '../assets/paper/2026-ACMMM-ForgeryVCR.png';
 
+import paper2027ICLRCCTTD from '../assets/paper/2027-ICLR-CCTTD.png';
+import paper2027ICLRForensicCPN from '../assets/paper/2027-ICLR-ForensicCPN.png';
+
+const iclr2027Titles = {
+  confidenceCalibration: {
+    en: "Know What You Don't Know: Confidence-Calibrated MLLMs for Tampering Text Detection",
+    zh: "Know What You Don't Know：用于篡改文本检测的置信度校准多模态大模型"
+  },
+  forensicCPN: {
+    en: "ForensicCPN: Towards Self-Evolving Forensic Skill for Image Forgery Detection and Localization",
+    zh: "ForensicCPN：面向图像伪造检测与定位的自演化取证技能"
+  }
+};
+
 export const profileData = {
   name: {
     en: "Shen Chen",
@@ -97,6 +111,15 @@ export const profileData = {
 };
 
 export const activities = [
+  {
+    id: 15,
+    date: "2026.12",
+    title: {
+      en: "2 papers accepted at ICLR 2027",
+      zh: "2 篇论文被 ICLR 2027 接收"
+    },
+    papers: [iclr2027Titles.confidenceCalibration, iclr2027Titles.forensicCPN]
+  },
   {
     id: 14,
     date: "2026",
@@ -340,6 +363,38 @@ export const activities = [
 ];
 
 export const publications = [
+  {
+    id: "p2027_1",
+    title: iclr2027Titles.confidenceCalibration,
+    authors: "Haoyi Deng, Zhongxi Chen, Shen Chen, Youchang Xiao, Bo Wang, Taiping Yao, Bin Li, Shouhong Ding",
+    conference: "ICLR 2027",
+    year: 2027,
+    role: { en: "Project Leader", zh: "项目负责人" },
+    abstract: {
+      en: "Multimodal large language models (MLLMs) can detect, localize, and explain text-image tampering, but lack explicit confidence outputs, which weakens the reliability of detection systems in practical scenarios. While calibration methods allow models to output confidence matching prediction accuracy, they optimize confidence separately and only consider correctness in calibration. Under such paradigm, models cannot learn forensically beneficial knowledge from calibration, nor can they perceive the certainty of their own analytical process. To address this, we propose a three-stage confidence-calibrated training framework that connects self-assessment with forensic learning. First, forensic continual pretraining on large-scale text-image data develops task-specific perceptual knowledge. Second, supervised fine-tuning introduces structured reasoning, answer, and confidence outputs together with a Confidence Grounding Attention Module (CGAM). CGAM uses the confidence representation to aggregate selected reasoning and answer representations, with auxiliary authenticity supervision tying this pathway to forensic prediction. Third, Group Relative Policy Optimization jointly optimizes forensic rewards and a Forensic-Quality-Aware Calibration (FQAC) reward. The calibration target combines current-rollout correctness and cross-rollout accuracy with token-level reasoning certainty, using the latter as an auxiliary process signal rather than a substitute for empirical correctness. Experiments on four test sets show that our framework outperforms TextShield-R1 and achieves an average Expected Calibration Error of 21.4%, lower than the evaluated calibration baselines.",
+      zh: "多模态大语言模型（MLLM）能够检测、定位并解释文本图像中的篡改，但通常缺乏显式置信度输出，削弱了检测系统在实际场景中的可靠性。现有校准方法虽然能使置信度与预测准确性匹配，却单独优化置信度且只考虑预测是否正确，难以借校准学习有助于取证的知识，也无法评估模型自身分析过程的确定性。为此，我们提出将自我评估与取证学习相结合的三阶段置信度校准训练框架。首先，在大规模文本图像数据上进行取证持续预训练，以学习任务相关的感知知识。其次，有监督微调引入结构化推理、答案及置信度输出，并加入置信度锚定注意力模块（CGAM）。该模块以置信度表征为查询，聚合所选推理与答案表征，再通过辅助真伪监督将该通路与取证判别绑定。最后，使用分组相对策略优化（GRPO）联合优化取证奖励与取证质量感知校准（FQAC）奖励。校准目标结合当前采样的正确性、跨采样准确率及词元级推理确定性；后者仅作为过程辅助信号，不替代实测正确性。四个测试集上的实验表明，本框架优于 TextShield-R1，平均期望校准误差（ECE）为 21.4%，低于所评估的校准基线。"
+    },
+    links: {},
+    image: paper2027ICLRCCTTD,
+    showFullFigure: true,
+    tags: ["Document Tamper Detection", "Confidence Calibration", "MLLM"]
+  },
+  {
+    id: "p2027_2",
+    title: iclr2027Titles.forensicCPN,
+    authors: "Haoyu Wang, Youmin Xu, Shen Chen, Taiping Yao, Shouhong Ding, Yanghua Xiao",
+    conference: "ICLR 2027",
+    year: 2027,
+    role: { en: "Corresponding Author", zh: "通讯作者" },
+    abstract: {
+      en: "Multimodal large language models (MLLMs) with external forensic tools can combine semantic reasoning with specialized evidence for image forgery detection and localization. Existing methods, however, largely encode tool-use experience in model parameters or predefined workflows, rather than learning it as a directly revisable forensic skill. This limits the ability to directly update forensic experience when new attacks and tools emerge. We propose ForensicCPN, which treats the executable forensic skill as the learning target while keeping the MLLM and expert tools frozen. Inspired by Colored Petri Nets (CPNs), ForensicCPN represents forensic experience as an executable skill graph. The agent first proposes a hypothesis about the manipulation and acquires evidence to verify it. As evidence accumulates, the hypothesis is confirmed, revised, or resolved into a verdict, with the evolving context carried through the CPN. A forensic harness executes the skill by maintaining its evolving evidence state and enforcing graph-defined actions. The skill is self-evolving through both skill learning and test-time skill evolving: multiple agents distill labeled execution trajectories into validated revisions, while unresolved cases trigger label-free exploration whose reusable discoveries are consolidated back into the skill. Across seven conventional manipulation benchmarks, ForensicCPN achieves the strongest aggregate detection performance while maintaining competitive region-localization performance among the compared methods. On AI inpainting and global synthesis, test-time skill evolving further improves adaptation without parameter updates.",
+      zh: "结合外部取证工具的多模态大语言模型（MLLM）能够融合语义推理和专业证据，检测并定位图像伪造。然而，现有方法多将工具使用经验固化在模型参数或预定义流程中，而非学习可直接修订的取证技能，因而难以在新攻击和新工具出现时直接更新取证经验。我们提出 ForensicCPN，将可执行取证技能作为学习目标，同时冻结 MLLM 和专家工具。受着色 Petri 网（CPN）启发，ForensicCPN 将取证经验表示为可执行技能图。智能体首先提出篡改假设并收集验证证据；随着证据积累，系统通过 CPN 传递不断更新的上下文，确认或修正假设并形成判决。取证执行框架负责维护证据状态，并约束系统按图定义执行动作。该技能通过技能学习和测试时技能演化实现自演化：多个智能体从带标注的执行轨迹中提炼并验证修订；未决样本触发无标注探索，所得可复用发现再写回技能图。在七个传统篡改评测基准上，ForensicCPN 在对比方法中取得最佳综合检测性能，区域定位表现也具有竞争力。面对 AI 局部重绘和整图合成，测试时技能演化无需更新模型参数即可进一步提升适应能力。"
+    },
+    links: {},
+    image: paper2027ICLRForensicCPN,
+    showFullFigure: true,
+    tags: ["Image Forgery Detection", "Skill Learning", "MLLM"]
+  },
   {
     id: "p2026_2",
     title: {

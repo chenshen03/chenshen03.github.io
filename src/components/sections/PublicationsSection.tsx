@@ -29,6 +29,7 @@ const PublicationsSection: React.FC = () => {
                 </div>
                 <div className="text-sm text-blue-600 dark:text-blue-400 font-medium">
                   {pub.conference.replace(String(pub.year), '').trim()} · {pub.year}
+                  {pub.role && <span> · {pub.role[lang] || pub.role.en}</span>}
                 </div>
               </div>
             }
@@ -39,8 +40,8 @@ const PublicationsSection: React.FC = () => {
                 <div className="mt-4 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-700">
                   <img 
                     src={pub.image} 
-                    alt="Framework Diagram" 
-                    className="w-full h-auto object-cover max-h-96"
+                    alt={pub.showFullFigure ? `${pub.title[lang] || pub.title.en} (${lang === 'zh' ? '方法框架图' : 'framework diagram'})` : "Framework Diagram"}
+                    className={pub.showFullFigure ? "w-full h-auto" : "w-full h-auto object-cover max-h-96"}
                   />
                 </div>
               )}
