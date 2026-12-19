@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { publications } from '../../store/mockData';
 import Collapse from '../Collapse';
@@ -8,11 +8,34 @@ const linkClass = 'inline-flex items-center px-3 py-1.5 text-sm font-medium text
 
 const PREVIEW_COUNT = 5;
 
+const prefetchVisibleFigures = () => {
+  publications.slice(0, PREVIEW_COUNT).forEach((pub) => {
+    if (!pub.image) return;
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = pub.image;
+  });
+};
+
 const PublicationsSection: React.FC = () => {
   const { t, i18n } = useTranslation();
   const lang = i18n.language?.startsWith('zh') ? 'zh' : 'en';
   const [expanded, setExpanded] = useState(false);
   const visible = expanded ? publications : publications.slice(0, PREVIEW_COUNT);
+
+  useEffect(() => {
+    let idleId = 0;
+    let timeoutId = 0;
+    if (typeof window.requestIdleCallback === 'function') {
+      idleId = window.requestIdleCallback(prefetchVisibleFigures, { timeout: 2000 });
+    } else {
+      timeoutId = window.setTimeout(prefetchVisibleFigures, 200);
+    }
+    return () => {
+      if (idleId) window.cancelIdleCallback(idleId);
+      if (timeoutId) window.clearTimeout(timeoutId);
+    };
+  }, []);
 
   return (
     <section id="publications" className="space-y-6">
@@ -49,7 +72,6 @@ const PublicationsSection: React.FC = () => {
                     alt={lang === 'zh'
                       ? `${pub.title.zh || pub.title.en}的方法框架图`
                       : `Framework diagram of ${pub.title.en}`}
-                    loading="lazy"
                     decoding="async"
                     className={pub.showFullFigure ? "w-full h-auto" : "w-full h-auto object-cover max-h-96"}
                   />
