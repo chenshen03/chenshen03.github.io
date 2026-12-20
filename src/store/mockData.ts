@@ -1,5 +1,4 @@
 import avatarImg from '../assets/avatar.webp';
-import paper2025ACMMMDITL from '../assets/paper/2025-ACMMM-DITL.webp';
 import paper2025ICMLEffort from '../assets/paper/2025-ICML-Effort.webp';
 import paper2025CVPRVLFFD from '../assets/paper/2025-CVPR-VLFFD.webp';
 import paper2025IJCVHDP from '../assets/paper/2025-IJCV-HDP.webp';
@@ -449,25 +448,6 @@ export const publications = [
     },
     image: paper2026ICMLGenShield,
     tags: ["AIGC Generation and Detection"]
-  },
-  {
-    id: "p2025_1",
-    title: {
-      en: "DITL2: Dual-Stage Invariance Transfer Learning for Generalizable Document Image Tampering Localization",
-      zh: "DITL2：双阶段不变性迁移学习用于通用文档图像篡改定位"
-    },
-    authors: "S Li, Y Guo, S Chen, B Li, K Lin, C Chen, H Li, T Yao, S Ding",
-    conference: "ACM MM 2025",
-    year: 2025,
-    abstract: {
-      en: "Document Image Tampering Localization (DITL) advances considerably, yet achieving robust cross-dataset generalization remains a formidable challenge for practical applications. Expanding existing document datasets for training is labor-intensive, making it appealing to incorporate data from non-document domains such as natural scene images. However, domain-specific variations, including differences in color distribution and texture, compromise the performance of joint training. To address this issue, we propose DITL2, a Dual-stage Invariance Transfer Learning framework for Document Image Tampering Localization that consists of Cross-Domain Invariance Pre-training (CDIP) and Frequency Decoupling Parameter Adaptation (FDPA). In the pre-training stage, CDIP employs style transfer and texture consistency learning to suppress domain-specific influences from tampered natural scene images, and tampering trace commonality learning to acquire domain-invariant features. In the fine-tuning stage, FDPA adapts the parameters of the pre-trained model, leveraging the general knowledge from the pre-trained model to address DITL tasks while reducing the risk of overfitting. Experiments show that this approach effectively leverages external data resources to boost model performance, achieving state-of-the-art results across a variety of cross-dataset settings.",
-      zh: "文档图像篡改定位（DITL）取得了显著进展，但实现跨数据集的鲁棒泛化仍然是实际应用中的一个严峻挑战。扩展现有文档数据集进行训练是劳动密集型的，因此将非文档域（如自然场景图像）的数据纳入训练是很有吸引力的。然而，域特定的变化，包括颜色分布和纹理的差异，会破坏联合训练的性能。为了解决这个问题，我们提出了DITL2，一个双阶段不变性迁移学习框架，用于文档图像篡改定位，由跨域不变性预训练（CDIP）和频率解耦参数适应（FDPA）组成。在预训练阶段，CDIP采用风格迁移和纹理一致性学习来抑制篡改的自然场景图像中的域特定影响，以及篡改痕迹共同学习来获取域不变特征。在微调阶段，FDPA适应预训练模型的参数，利用预训练模型的通用知识来解决DITL任务，同时降低过拟合的风险。实验表明，这种方法有效地利用外部数据资源来提升模型性能，在各种跨域设置上实现了最先进的性能。"
-    },
-    links: {
-      pdf: "https://dl.acm.org/doi/pdf/10.1145/3746027.3754857",
-    },
-    image: paper2025ACMMMDITL,
-    tags: ["Document Tamper Detection"]
   },
   {
     id: "p2025_2",
