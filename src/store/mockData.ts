@@ -15,6 +15,7 @@ import paper2026ACMMMForgeryVCR from '../assets/paper/2026-ACMMM-ForgeryVCR.webp
 
 import paper2027ICLRCCTTD from '../assets/paper/2027-ICLR-CCTTD.webp';
 import paper2027ICLRForensicCPN from '../assets/paper/2027-ICLR-ForensicCPN.webp';
+import paper2027AAAISAME from '../assets/paper/2027-AAAI-SAME.webp';
 
 const iclr2027Titles = {
   confidenceCalibration: {
@@ -25,6 +26,11 @@ const iclr2027Titles = {
     en: "ForensicCPN: Towards Self-Evolving Forensic Skill for Image Forgery Detection and Localization",
     zh: "ForensicCPN：面向图像伪造检测与定位的自演化取证技能"
   }
+};
+
+const same2027Title = {
+  en: "SAME: Semantically Aligned Mask Annotation for Generative Editing",
+  zh: "SAME：面向生成式编辑的语义对齐掩码标注"
 };
 
 export const profileData = {
@@ -121,6 +127,15 @@ export const profileData = {
 };
 
 export const activities = [
+  {
+    id: 18,
+    date: "2026.12",
+    title: {
+      en: "1 paper accepted at AAAI 2027",
+      zh: "1 篇论文被 AAAI 2027 接收"
+    },
+    papers: [same2027Title]
+  },
   {
     id: 15,
     date: "2026.12",
@@ -404,6 +419,22 @@ export const publications = [
     image: paper2027ICLRForensicCPN,
     showFullFigure: true,
     tags: ["Image Forgery Detection", "Skill Learning", "MLLM"]
+  },
+  {
+    id: "p2027_3",
+    title: same2027Title,
+    authors: "Yangxin Yu, Bin Li, Yiting Wang, Haowei Wang, Shen Chen, Haodong Li, Peiyu Zhuang, Bo Wang, Youchang Xiao, Taiping Yao, Shouhong Ding",
+    conference: "AAAI 2027",
+    year: 2027,
+    role: { en: "Corresponding Author", zh: "通讯作者" },
+    abstract: {
+      en: "Image manipulation localization (IML) remains challenging for local edits made by generative AI, due in part to existing fine-grained mask annotations are often inaccurate. Fine-grained mask annotations based on pixel differences may include regions containing only imperceptible pixel-level variations from diffusion resynthesis, whereas those based on semantic-level cues may not capture the full extent of perceptible changes in attributes, textures, or object parts. To address these limitations, we propose Semantically Aligned Mask Annotation for Generative Editing (SAME). SAME treats refined pixel-level differences as a noisy prior that provides spatial guidance for subsequent change assessment. Attention-based fusion then combines this prior with semantic-level change cues derived from multi-depth features to generate fine-grained mask annotations aligned with perceptible content changes. Trained on a dataset with instance-mask annotations, SAME generalizes without retraining across test sets from diverse domains. It outperforms all compared methods, achieving average mIoU and changed-region F1 scores of 92.67% and 93.15%. Furthermore, existing IML models fine-tuned with SAME annotations achieve the highest average cross-domain performance among the evaluated supervision schemes, suggesting that more precise annotations provide better supervision for IML training.",
+      zh: "图像篡改定位（IML）在应对生成式人工智能的局部编辑时仍然具有挑战性，部分原因在于现有细粒度掩码标注往往不够准确。基于像素差异的细粒度掩码标注可能包含仅由扩散重合成带来、难以察觉的像素级变化区域；而基于语义线索的标注则可能无法覆盖属性、纹理或物体部件中可感知变化的完整范围。为解决这些局限，我们提出面向生成式编辑的语义对齐掩码标注方法（SAME）。SAME 将精炼后的像素级差异视为带噪先验，为后续变化评估提供空间引导。随后，基于注意力的融合将该先验与由多深度特征得到的语义级变化线索相结合，生成与可感知内容变化对齐的细粒度掩码标注。SAME 在带有实例掩码标注的数据集上训练后，无需重新训练即可泛化到不同领域的测试集。该方法优于所有对比方法，平均 mIoU 与变化区域 F1 分别达到 92.67% 和 93.15%。此外，使用 SAME 标注微调的现有 IML 模型，在所评估的监督方案中取得了最高的平均跨域性能，表明更精确的标注能为 IML 训练提供更好的监督。"
+    },
+    links: {},
+    image: paper2027AAAISAME,
+    showFullFigure: true,
+    tags: ["Image Manipulation Localization", "Generative Editing"]
   },
   {
     id: "p2026_2",
