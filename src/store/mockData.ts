@@ -39,8 +39,8 @@ export const profileData = {
     zh: "陈燊"
   },
   title: {
-    en: "Security Forensics Algorithm Owner",
-    zh: "安全鉴伪算法负责人"
+    en: "Senior Algorithm Researcher",
+    zh: "高级算法研究员"
   },
   university: {
     en: "Tencent Youtu Lab",
@@ -86,8 +86,8 @@ export const profileData = {
         zh: "腾讯优图实验室"
       },
       degree: {
-        en: "Security Forensics Algorithm Owner",
-        zh: "安全鉴伪算法负责人"
+        en: "Senior Algorithm Researcher",
+        zh: "高级算法研究员"
       },
       year: {
         en: "2021 - Present",
