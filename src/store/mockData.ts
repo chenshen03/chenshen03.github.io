@@ -76,8 +76,8 @@ export const profileData = {
     ]
   },
   interests: {
-    en: ["MLLM", "Agent", "Image Forensics", "Deepfake Detection", "AIGC Detection"],
-    zh: ["多模态大模型", "智能体", "图像取证", "深度伪造检测", "AIGC检测"]
+    en: ["Multimedia Forensics", "AIGC Detection", "MLLM", "Agent", "Self-Evolving"],
+    zh: ["多媒体取证", "AIGC 检测", "多模态大模型", "智能体", "自进化"]
   },
   education: [
     {
@@ -128,15 +128,6 @@ export const profileData = {
 
 export const activities = [
   {
-    id: 18,
-    date: "2026.12",
-    title: {
-      en: "1 paper accepted at AAAI 2027",
-      zh: "1 篇论文被 AAAI 2027 接收"
-    },
-    papers: [same2027Title]
-  },
-  {
     id: 15,
     date: "2026.12",
     title: {
@@ -144,6 +135,15 @@ export const activities = [
       zh: "2 篇论文被 ICLR 2027 接收"
     },
     papers: [iclr2027Titles.confidenceCalibration, iclr2027Titles.forensicCPN]
+  },
+  {
+    id: 18,
+    date: "2026.12",
+    title: {
+      en: "1 paper accepted at AAAI 2027",
+      zh: "1 篇论文被 AAAI 2027 接收"
+    },
+    papers: [same2027Title]
   },
   {
     id: 14,
