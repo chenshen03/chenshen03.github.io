@@ -443,7 +443,10 @@ export const publications = [
       zh: "ForgeryVCR：通过 MLLM 中高效取证工具进行视觉中心推理的图像伪造检测与定位"
     },
     authors: "Y Wang, S Chen, H Wang, R Peng, T Yao, S Tan, C Chen, B Li, S Ding",
-    conference: "ACM MM 2026 (Outstanding Paper Award 🏆)",
+    conference: {
+      en: "ACM MM 2026 (Outstanding Paper Award 🏆)",
+      zh: "ACM MM 2026 (杰出论文奖 🏆)"
+    },
     year: 2026,
     role: { en: "Co-first Author · Project Leader", zh: "共一 · 项目负责人" },
     abstract: {
