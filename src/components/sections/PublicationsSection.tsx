@@ -8,6 +8,13 @@ const linkClass = 'inline-flex items-center px-3 py-1.5 text-sm font-medium text
 
 const PREVIEW_COUNT = 5;
 
+type LocalizedText = string | { en: string; zh: string };
+
+const localizeText = (value: LocalizedText, lang: 'en' | 'zh'): string => {
+  if (typeof value === 'string') return value;
+  return value[lang] || value.en;
+};
+
 const prefetchVisibleFigures = () => {
   publications.slice(0, PREVIEW_COUNT).forEach((pub) => {
     if (!pub.image) return;
@@ -57,7 +64,7 @@ const PublicationsSection: React.FC = () => {
                   {pub.authors}
                 </div>
                 <div className="text-sm text-blue-600 dark:text-blue-400 font-medium">
-                  {pub.conference.replace(String(pub.year), '').trim()} · {pub.year}
+                  {localizeText(pub.conference, lang).replace(String(pub.year), '').trim()} · {pub.year}
                   {pub.role && <span> · {pub.role[lang] || pub.role.en}</span>}
                 </div>
               </div>
